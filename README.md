@@ -1,50 +1,123 @@
-# Student Performance Portal
+# Student Performance Analytics Portal
 
 ## Project Overview
 
-Student Performance Portal is a MERN Stack-based web application designed to manage and monitor student academic performance. The project aims to provide an organized platform where student records, results, and performance data can be managed efficiently.
+Student Performance Analytics Portal is a backend application developed using the MERN Stack. The project allows management of student records and includes secure user authentication using JWT and bcrypt.
 
 ## Features
 
-* Student Record Management
-* Academic Performance Tracking
-* Secure Data Handling
-* User-Friendly Interface
-* Scalable MERN Stack Architecture
+### Student Management
+- Add Student
+- View Students
+- Update Student
+- Delete Student
 
-## Tech Stack
+### Authentication
+- User Registration
+- User Login
+- Password Encryption using bcrypt
+- JWT Authentication
+- Protected Routes
+- Input Validation
 
-* MongoDB
-* Express.js
-* React.js
-* Node.js
+## Technologies Used
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT (JSON Web Token)
+- bcryptjs
+- Postman
+- GitHub
+- VS Code
+
+## API Endpoints
+
+### Authentication APIs
+
+#### Register User
+POST /api/register
+
+#### Login User
+POST /api/login
+
+---
+
+### Student APIs
+
+#### Get All Students
+GET /api/students
+
+#### Add Student
+POST /api/students
+
+#### Update Student
+PUT /api/students/:id
+
+#### Delete Student
+DELETE /api/students/:id
+
+---
 
 ## Project Structure
 
 ```text
-student-performance-portal/
-├── client/
-├── server/
-├── database/
-├── README.md
-└── package.json
+backend
+│
+├── models
+│   ├── student.js
+│   └── user.js
+│
+├── routes
+│   ├── studentRoutes.js
+│   └── authRoutes.js
+│
+├── middleware
+│   └── authMiddleware.js
+│
+├── server.js
+│
+├── API_DOCUMENTATION.md
+│
+├── package.json
+│
+└── node_modules
 ```
 
-## Learning Objectives
+## Installation
 
-* Understand MERN Stack project structure
-* Practice frontend and backend integration
-* Learn database connectivity with MongoDB
-* Build real-world full-stack development skills
+1. Clone the repository
 
-## Status
+```bash
+git clone <repository-url>
+```
 
-🚧 Project currently in development as part of a MERN Stack learning journey.
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Start the server
+
+```bash
+node server.js
+```
+
+## Learning Outcomes
+
+- Backend Development with Node.js and Express.js
+- MongoDB Database Integration
+- REST API Development
+- CRUD Operations
+- Authentication and Authorization
+- JWT Implementation
+- Password Hashing using bcrypt
+- API Testing using Postman
 
 ## Author
 
 Marukh Imran
 
-## License
-
-This project is created for educational and learning purposes.
+MERN Stack Development Intern
